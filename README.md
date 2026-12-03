@@ -108,7 +108,7 @@ Output:
 <img width="965" height="713" alt="image" src="https://github.com/user-attachments/assets/5d01192d-6a5a-458b-a680-963f0283eacf" />
 
 
-<img width="965" height="713" alt="image" src="https://github.com/user-attachments/assets/6a025717-ad6e-4eb3-b7fe-74d26367d79a" />
+<img width="975" height="676" alt="image" src="https://github.com/user-attachments/assets/ab3b265e-4067-4fe2-bc97-997dfd72bfb2" />
 
 
 ## RESULT: 
